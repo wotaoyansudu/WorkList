@@ -1,17 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 图标：墨绿圆 + 白色对勾，图形全部落在自适应图标中心 66dp 安全区内 -->
+<!-- WorkList 方案 08：留白三行彩点（全部落在 66dp 安全区内） -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- 首行暖杏桃圆点 -->
     <path
-        android:fillColor="#2F5D50"
-        android:pathData="M54,30a24,24 0 1,0 0,48a24,24 0 1,0 0,-48z" />
+        android:fillColor="#FFDF7447"
+        android:pathData="M34,33.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <!-- 第一行深松青横杠 -->
     <path
-        android:strokeColor="#F7FBF8"
-        android:strokeWidth="5"
+        android:strokeColor="#FF226657"
+        android:strokeWidth="7.6"
         android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M44,54.5l6.5,6.5l13.5,-14.5" />
+        android:pathData="M47,39H75" />
+    <!-- 第二行柔和松青横杠 -->
+    <path
+        android:strokeColor="#BD226657"
+        android:strokeWidth="7.6"
+        android:strokeLineCap="round"
+        android:pathData="M33,54H75" />
+    <!-- 第三行浅松青横杠 -->
+    <path
+        android:strokeColor="#61226657"
+        android:strokeWidth="7.6"
+        android:strokeLineCap="round"
+        android:pathData="M33,69H62" />
 </vector>
