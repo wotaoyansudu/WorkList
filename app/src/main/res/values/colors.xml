@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 暖纸底色：不用纯白，清单类 App 长时间看更舒服 -->
+    <color name="paper">#FFFBF9F4</color>
+    <color name="paper_dark">#FF131311</color>
+    <color name="ink">#FF1B1C1A</color>
+</resources>

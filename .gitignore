@@ -1,0 +1,65 @@
+# ============================================================
+# WorkList .gitignore (GitHub 发布隐私保护配置)
+# ============================================================
+
+# 1. 签名密钥、证书与环境变量（绝不入库）
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+.env
+.env.*
+secrets.*
+
+# 2. 本机 SDK / IDE / 系统配置（含本机绝对路径与用户名）
+local.properties
+.idea/
+*.iml
+.vscode/
+.cursor/
+.fleet/
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 3. 构建缓存与编译产物
+build/
+app/build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+*.hprof
+
+# 4. 安装包与分发目录（请通过 GitHub Releases 发布，不入代码库）
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 5. 本地离线依赖仓库（体积大，联网环境无需入库）
+local-maven/
+
+# 6. 本地数据库快照、调试截图、UI Dump 与日志
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log
+shot-*.png
+crop-*.png
+ui.xml
+ui_*.xml
+tmp/
+preview/
+build_release.bat
+docs/screenshots/v14-01-home.png
